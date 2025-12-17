@@ -1,6 +1,0 @@
-#ifndef QUALAENGINE_LIBRARY_H
-#define QUALAENGINE_LIBRARY_H
-
-void hello();
-
-#endif // QUALAENGINE_LIBRARY_H

@@ -1,6 +1,7 @@
-cmake_minimum_required(VERSION 4.1)
+cmake_minimum_required(VERSION 3.22)
 project(QualaEngine)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_library(QualaEngine STATIC library.cpp)
+add_subdirectory(Engine)
+add_subdirectory(Sandbox)
